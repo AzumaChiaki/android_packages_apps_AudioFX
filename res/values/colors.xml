@@ -6,26 +6,41 @@
      SPDX-License-Identifier: BSD-3-Clause
 -->
 <resources>
-    <color name="highlight">#cc8f8f8f</color>
+    <bool name="light_system_bars">true</bool>
 
-    <color name="white">#ffffffff</color>
+    <color name="page_background">@android:color/system_surface_container_light</color>
+    <color name="popup_surface">@android:color/system_surface_bright_light</color>
+    <color name="icon_button_background">@android:color/system_surface_container_highest_light</color>
+    <color name="primary_text">@android:color/system_on_surface_light</color>
+    <color name="secondary_text">@android:color/system_on_surface_variant_light</color>
+    <color name="highlight">@android:color/system_primary_light</color>
+    <color name="delete_icon">@android:color/system_error_light</color>
+    <color name="equalizer_surface">@android:color/system_primary_container_light</color>
+    <color name="on_equalizer">@android:color/system_on_primary_container_light</color>
+    <color name="disabled_eq">@android:color/system_outline_light</color>
+    <color name="radial_knob_arc_bg">@android:color/system_outline_variant_light</color>
+    <color name="radial_knob_arc_bg_disabled">@android:color/system_outline_light</color>
+    <color name="preset_secondary">@android:color/system_secondary_light</color>
+    <color name="preset_tertiary">@android:color/system_tertiary_light</color>
 
-    <color name="preset_custom">#CE5B4C</color>
-    <color name="preset_normal">#CB6139</color>
-    <color name="preset_classical">#BE963F</color>
-    <color name="preset_dance">#BEBD3F</color>
-    <color name="preset_flat">#84B74E</color>
-    <color name="preset_folk">#80B74F</color>
-    <color name="preset_metal">#65B759</color>
-    <color name="preset_hiphop">#5CB797</color>
-    <color name="preset_jazz">#5B82B7</color>
-    <color name="preset_pop">#585DCA</color>
-    <color name="preset_rock">#9A62CB</color>
-    <color name="preset_electronic">#C862C5</color>
-    <color name="preset_small_speakers">#CB629A</color>
-    <color name="band_bar_color_selected">#ffffffff</color>
-    <color name="knob_container_background">#323437</color>
-    <color name="disabled_eq">#ff6c6c6c</color>
-    <color name="radial_knob_arc_bg">#4e5052</color>
-    <color name="radial_knob_arc_bg_disabled">#6c6c6c</color>
+    <!-- Opaque alpha mask only. No visible element uses this colour. -->
+    <color name="white">@android:color/white</color>
+
+    <color name="knob_container_background">@color/page_background</color>
+    <color name="band_bar_color_selected">@color/highlight</color>
+
+    <!-- The preset animator tints the dial arcs and the selected page dot only. -->
+    <color name="preset_custom">@color/highlight</color>
+    <color name="preset_normal">@color/highlight</color>
+    <color name="preset_classical">@color/preset_secondary</color>
+    <color name="preset_dance">@color/preset_tertiary</color>
+    <color name="preset_flat">@color/highlight</color>
+    <color name="preset_folk">@color/preset_secondary</color>
+    <color name="preset_metal">@color/preset_tertiary</color>
+    <color name="preset_hiphop">@color/highlight</color>
+    <color name="preset_jazz">@color/preset_secondary</color>
+    <color name="preset_pop">@color/preset_tertiary</color>
+    <color name="preset_rock">@color/highlight</color>
+    <color name="preset_electronic">@color/preset_secondary</color>
+    <color name="preset_small_speakers">@color/preset_tertiary</color>
 </resources>

@@ -21,6 +21,8 @@
             android:layout_gravity="center_vertical"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
+            android:background="@null"
+            android:foreground="@drawable/switch_feedback"
             android:theme="@style/Theme.Material3.DynamicColors.DayNight"
     />
 

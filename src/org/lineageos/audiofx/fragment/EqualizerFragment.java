@@ -103,7 +103,10 @@ public class EqualizerFragment extends AudioFxBaseFragment
 
     @Override
     public void updateFragmentBackgroundColors(int color) {
-        getView().setBackgroundColor(color);
+        // The colours of the presets don't follow the night mode, the selected dot has to stand out in both.
+        if (mPresetPageIndicator != null) {
+            mPresetPageIndicator.setFillColor(getResources().getColor(R.color.highlight, null));
+        }
     }
 
     public void jumpToPreset(int index) {

@@ -6,8 +6,6 @@
 
 package org.lineageos.audiofx.fragment;
 
-import android.content.res.ColorStateList;
-import android.graphics.Color;
 import android.media.AudioDeviceInfo;
 import android.os.Bundle;
 import android.util.Log;
@@ -63,9 +61,6 @@ public class ControlsFragment extends AudioFxBaseFragment {
         if (mKnobContainer != null) {
             mKnobContainer.updateKnobHighlights(color);
         }
-        if (mReverbSwitch != null) {
-            updateSwitchColor(mReverbSwitch, color);
-        }
     }
 
 
@@ -81,24 +76,6 @@ public class ControlsFragment extends AudioFxBaseFragment {
             mReverbSwitch.setChecked(mConfig.getReverbEnabled());
             mReverbSwitch.setEnabled(currentDeviceEnabled);
         }
-    }
-
-    private void updateSwitchColor(MaterialSwitch view, int color) {
-        ColorStateList trackStates = new ColorStateList(
-                new int[][]{
-                        new int[]{-android.R.attr.state_enabled},
-                        new int[]{android.R.attr.state_checked},
-                        new int[]{}
-                },
-                new int[]{
-                        color,
-                        color,
-                        Color.GRAY
-                }
-        );
-
-        view.setTrackTintList(trackStates);
-        view.invalidate();
     }
 
     @Override

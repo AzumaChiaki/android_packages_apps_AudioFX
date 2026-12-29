@@ -22,27 +22,28 @@
                 android:layout_height="match_parent">
             <ImageView
                     android:id="@+id/remove"
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:src="@drawable/ic_content_clear"
-                    android:paddingStart="0dp"
-                    android:paddingEnd="12dp"
-                    />
+                    android:layout_width="40dp"
+                    android:layout_height="40dp"
+                    android:layout_marginEnd="4dp"
+                    android:background="@drawable/icon_button_background"
+                    android:scaleType="center"
+                    android:src="@drawable/ic_content_clear" />
 
             <ImageView
                     android:id="@+id/rename"
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:src="@drawable/ic_content_create"
-                    android:paddingStart="0dp"
-                    android:paddingEnd="12dp"
-                    />
+                    android:layout_width="40dp"
+                    android:layout_height="40dp"
+                    android:layout_marginEnd="4dp"
+                    android:background="@drawable/icon_button_background"
+                    android:scaleType="center"
+                    android:src="@drawable/ic_content_create" />
             <CheckBox
                     android:id="@+id/lock"
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
+                    android:layout_width="40dp"
+                    android:layout_height="40dp"
+                    android:background="@drawable/icon_button_background"
                     android:button="@drawable/toggle_lock"
-                    />
+                    android:buttonTint="@null" />
         </LinearLayout>
 
         <LinearLayout
@@ -51,10 +52,11 @@
                 android:layout_height="match_parent">
             <ImageView
                     android:id="@+id/save"
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:src="@drawable/ic_content_add_circle_outline"
-                    />
+                    android:layout_width="40dp"
+                    android:layout_height="40dp"
+                    android:background="@drawable/icon_button_background"
+                    android:scaleType="center"
+                    android:src="@drawable/ic_content_add_circle_outline" />
         </LinearLayout>
 
     </FrameLayout>

@@ -488,7 +488,7 @@ public class EqualizerManager {
      * @return a color which is associated with this preset.
      */
     public int getAssociatedPresetColorHex(int index) {
-        int r = -1;
+        int r;
 
         int[] colors = {
                 R.color.preset_normal,
@@ -510,7 +510,7 @@ public class EqualizerManager {
             r = R.color.preset_custom;
         } else {
             if (index >= colors.length) {
-                return r;
+                return mContext.getColor(R.color.highlight);
             }
 
             r = colors[index];

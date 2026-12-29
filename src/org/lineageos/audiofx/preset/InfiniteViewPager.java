@@ -50,8 +50,9 @@ public class InfiniteViewPager extends ViewPager {
 
     @Override
     public void onMeasure(int widthMeasureSpec, int heightMeasureSpec) {
-        int textSize = getResources().getDimensionPixelSize(R.dimen.preset_text_size)
-                + getResources().getDimensionPixelSize(R.dimen.preset_text_padding);
+        // The label has the padding above and below; Chinese glyphs are taller than the text size.
+        int textSize = Math.round(getResources().getDimension(R.dimen.preset_text_size) * 1.4f)
+                + 2 * getResources().getDimensionPixelSize(R.dimen.preset_text_padding);
         super.onMeasure(widthMeasureSpec,
                 MeasureSpec.makeMeasureSpec(textSize, MeasureSpec.EXACTLY));
     }

@@ -67,13 +67,10 @@ public class ActivityMusic extends Activity {
 
         ViewCompat.setOnApplyWindowInsetsListener(findViewById(R.id.main_fragment),
                 (view, insets) -> {
-            Insets systemInsets = insets.getInsets(WindowInsetsCompat.Type.systemBars());
-            view.setPadding(
-                    view.getPaddingLeft(),
-                    systemInsets.top,
-                    view.getPaddingRight(),
-                    systemInsets.bottom
-            );
+            Insets systemInsets = insets.getInsets(WindowInsetsCompat.Type.systemBars()
+                    | WindowInsetsCompat.Type.displayCutout());
+            view.setPadding(systemInsets.left, systemInsets.top,
+                    systemInsets.right, systemInsets.bottom);
             return WindowInsetsCompat.CONSUMED;
         });
 

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: The LineageOS Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <bool name="light_system_bars">false</bool>
+
+    <color name="page_background">@android:color/system_surface_container_dark</color>
+    <color name="popup_surface">@android:color/system_surface_bright_dark</color>
+    <color name="icon_button_background">@android:color/system_surface_container_highest_dark</color>
+    <color name="primary_text">@android:color/system_on_surface_dark</color>
+    <color name="secondary_text">@android:color/system_on_surface_variant_dark</color>
+    <color name="highlight">@android:color/system_primary_dark</color>
+    <color name="delete_icon">@android:color/system_error_dark</color>
+    <color name="equalizer_surface">@android:color/system_primary_container_dark</color>
+    <color name="on_equalizer">@android:color/system_on_primary_container_dark</color>
+    <color name="disabled_eq">@android:color/system_outline_dark</color>
+    <color name="radial_knob_arc_bg">@android:color/system_outline_variant_dark</color>
+    <color name="radial_knob_arc_bg_disabled">@android:color/system_outline_dark</color>
+    <color name="preset_secondary">@android:color/system_secondary_dark</color>
+    <color name="preset_tertiary">@android:color/system_tertiary_dark</color>
+</resources>

@@ -9,7 +9,6 @@ package org.lineageos.audiofx.eq;
 import android.content.Context;
 import android.content.res.Resources;
 import android.graphics.Canvas;
-import android.graphics.Color;
 import android.graphics.DashPathEffect;
 import android.graphics.Paint;
 import android.graphics.Path;
@@ -158,16 +157,17 @@ public class EqContainerView extends FrameLayout
 
         mSelectedBandColor = r.getColor(R.color.band_bar_color_selected, mContext.getTheme());
 
+        final int labelColor = mContext.getColor(R.color.on_equalizer);
         mTextPaint = new Paint();
         mTextPaint.setAntiAlias(true);
-        mTextPaint.setColor(Color.WHITE);
+        mTextPaint.setColor(labelColor);
         mTextPaint.setTextAlign(Paint.Align.CENTER);
         mTextPaint.setElegantTextHeight(true);
         mTextPaint.setTextSize(selectedBoxTextSize);
 
         mFreqPaint = new Paint();
         mFreqPaint.setAntiAlias(true);
-        mFreqPaint.setColor(Color.WHITE);
+        mFreqPaint.setColor(labelColor);
         mFreqPaint.setTextAlign(Paint.Align.CENTER);
         mFreqPaint.setTextSize(freqTextSize);
 
@@ -176,7 +176,7 @@ public class EqContainerView extends FrameLayout
         mSelectedFreqPaint.setTextSize(selectedBoxTextSize);
 
         mCenterLinePaint = new Paint();
-        mCenterLinePaint.setColor(Color.WHITE);
+        mCenterLinePaint.setColor(mSelectedBandColor);
         mCenterLinePaint.setAntiAlias(true);
         mCenterLinePaint.setPathEffect(new DashPathEffect(new float[]{6, 6}, 0));
         mCenterLinePaint.setStyle(Paint.Style.STROKE);
@@ -262,7 +262,7 @@ public class EqContainerView extends FrameLayout
                 } else {
                     bar.setAlpha(0.8f);
                 }
-                bar.setBackgroundColor(Color.WHITE);
+                bar.setBackgroundColor(mSelectedBandColor);
 
                 addView(bar, getFrameParams(i));
                 bar.setParentHeight(mHeight, getTop());
